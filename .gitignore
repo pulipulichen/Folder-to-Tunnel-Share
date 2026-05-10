@@ -1,0 +1,5 @@
+cloudflared-tunnel-url.txt
+cloudflared-tunnel-short-url.txt
+cloudflared
+__pycache__/
+*.pyc
